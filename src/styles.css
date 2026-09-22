@@ -288,6 +288,42 @@ input[type=range]::-moz-range-thumb { width: 15px; height: 15px; border-radius: 
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .legend i { width: 11px; height: 11px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
 
+.pair { display: flex; flex-direction: column; gap: 10px; }
+.pair .grp { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; color: var(--ink-soft); font-size: 13px; }
+.pair .grp > span:first-child {
+  font-family: var(--font-mono); font-size: 12px; color: var(--ink-faint);
+  min-width: 4.6em; flex-shrink: 0;
+}
+.pair .grp b {
+  font-family: var(--font-mono); font-weight: 600; min-width: 1.4em; text-align: center;
+  padding: 3px 8px; border-radius: 4px; background: var(--paper); border: 1px solid var(--rule);
+}
+.pair .grp .vs { color: var(--ink-faint); font-size: 12px; padding: 0 2px; }
+.pair .grp .mean { font-family: var(--font-mono); font-size: 12px; color: var(--ink-faint); margin-left: 4px; }
+.pair .obs b { background: var(--red-wash); border-color: var(--red-line); color: var(--red-ink); }
+.pair .obs b.dim { background: var(--paper); border-color: var(--rule); color: var(--ink-soft); }
+.pair .now b { background: var(--moss-wash); border-color: transparent; color: var(--moss); }
+.pair .now b.dim { background: var(--paper); border: 1px solid var(--rule); color: var(--ink-soft); }
+.pair .now.empty { color: var(--ink-faint); font-size: 12.5px; min-height: 28px; }
+
+.stat-grid {
+  display: grid; grid-template-columns: 5.6em repeat(4, 1fr);
+  gap: 4px 8px; align-items: center; margin-top: 18px;
+  font-family: var(--font-mono); font-size: 12.5px; text-align: center;
+}
+.stat-grid .lbl { text-align: left; color: var(--ink-faint); }
+.stat-grid button {
+  font-family: inherit; font-size: inherit; background: transparent; border: none;
+  cursor: pointer; color: var(--ink-soft); padding: 2px 0;
+}
+.stat-grid .on { color: var(--red-ink); font-weight: 600; }
+/* 四列对齐的那一刻：整张表压成墨绿，这是这一页要看的东西。 */
+.stat-grid .settled { color: var(--moss); }
+.stat-grid .settled.on { color: var(--moss); font-weight: 600; }
+.pick { cursor: pointer; border-radius: 6px; padding: 6px 4px; border: 1px solid transparent; transition: border-color 0.15s; }
+.pick:hover { border-color: var(--rule); }
+.pick.on { border-color: var(--red-line); }
+
 .readout { display: flex; flex-wrap: wrap; gap: 18px 28px; margin-top: 18px; font-family: var(--font-mono); font-size: 13px; }
 .readout .item { display: flex; flex-direction: column; }
 .readout .item .lbl { color: var(--ink-faint); font-size: 11px; }

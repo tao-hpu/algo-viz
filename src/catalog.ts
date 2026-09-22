@@ -106,6 +106,26 @@ export const catalog: Category[] = [
     ],
   },
   {
+    name: '看见分布',
+    blurb: '一个数背后是一整排可能性。不把那排画出来，这个数没法读。',
+    algos: [
+      {
+        slug: 'p-value',
+        title: 'P 值',
+        hook: '假设原假设成立，手头这份数据有多靠边。',
+        status: 'live',
+        level: '入门',
+      },
+      {
+        slug: 'anscombe',
+        title: 'Anscombe 四重奏',
+        hook: '均值、方差、相关、回归线全一样，四张图画出来完全不像。',
+        status: 'live',
+        level: '入门',
+      },
+    ],
+  },
+  {
     name: '前沿现场',
     blurb: '悬了一百年、最近才落地的问题。数学不是一本已经写完的书。',
     algos: [

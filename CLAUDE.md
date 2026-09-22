@@ -2,6 +2,8 @@
 
 算法可视化实验室，线上 **algo.fim.ai**。Vite + React + TS + react-router，交互全 SVG 手写、零图表库。
 
+> 仓里的 `AGENTS.md` 是指向本文件的符号链接，给按那个约定名找项目须知的工具用。别把它改回副本，两份会各自漂。改须知只改这一个文件。
+
 ## 部署（线上 algo.fim.ai）
 
 **本地构建 + rsync 静态产物**，服务器不构建。aws-hk 是共享生产机（7.6G 内存跑着十几个容器，含 fim-one 全家桶），在上面构建的风险是内存尖峰把邻居 OOM 掉，不只是自己失败。这也是三个前端项目（algo-viz / linalg-to-attention / llm-from-scratch）的统一做法。改完代码四步：
