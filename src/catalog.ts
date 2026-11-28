@@ -127,12 +127,19 @@ export const catalog: Category[] = [
   },
   {
     name: '前沿现场',
-    blurb: '悬了一百年、最近才落地的问题。数学不是一本已经写完的书。',
+    blurb: '悬了上百年的问题：有的最近才落地，有的还在一步步往前推。数学不是一本已经写完的书。',
     algos: [
       {
         slug: 'kakeya',
         title: '挂谷猜想',
         hook: '针转一圈扫过的面积可以是 0，但它的维数一分也不能少。',
+        status: 'live',
+        level: '进阶',
+      },
+      {
+        slug: 'riemann',
+        title: '黎曼猜想',
+        hook: '质数计数的误差有多大，取决于 ζ 的零点是不是全在 σ = ½ 那条竖线上。',
         status: 'live',
         level: '进阶',
       },
