@@ -349,3 +349,14 @@ input[type=range]::-moz-range-thumb { width: 15px; height: 15px; border-radius: 
   .topnav a { white-space: nowrap; }
   .topbar-left { gap: 10px; min-width: 0; }
 }
+
+/* 滚动条：细、无轨道，悬停加深，颜色取本站分隔线色。
+   Firefox 与 Chrome 121+ 读 scrollbar-*；Safari 与旧版 Chromium 读 ::-webkit-scrollbar。
+   写在 * 上，页面主滚动和表格、搜索框等内部滚动区一起生效；
+   局部规则（如侧栏「悬停才显示」）选择器更具体，照常覆盖这里。 */
+* { scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 99px; border: 2px solid transparent; background-clip: padding-box; }
+*::-webkit-scrollbar-thumb:hover { background: var(--ink-faint); background-clip: padding-box; }
+*::-webkit-scrollbar-corner { background: transparent; }
