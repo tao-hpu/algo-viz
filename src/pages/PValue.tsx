@@ -538,7 +538,7 @@ export function PValue() {
           <line x1={toN(X_MIN, 0)[0]} y1={toN(0, 0)[1]} x2={toN(X_MAX, 0)[0]} y2={toN(0, 0)[1]} stroke={RULE} />
           {xTicks.map((t) => (
             <text key={t} x={toN(t, 0)[0]} y={NH - 16} textAnchor="middle" fontSize={11} fill={FAINT} fontFamily="ui-monospace, monospace">
-              {step < 1 ? t.toFixed(step < 0.25 ? 2 : 1) : String(t)}
+              {step < 1 ? t.toFixed(step === 0.25 ? 2 : 1) : String(t)}
             </text>
           ))}
           <text x={toN(X_MAX, 0)[0]} y={NH - 16} textAnchor="end" fontSize={11} fill={FAINT} fontFamily="ui-monospace, monospace">观测差</text>
