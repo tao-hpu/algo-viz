@@ -137,6 +137,13 @@ export const catalog: Category[] = [
         level: '进阶',
       },
       {
+        slug: 'prime-spiral',
+        title: '质数螺旋',
+        hook: '旋臂来自 2π ≈ 710/113，所有整数都有；质数只是空出一部分臂。',
+        status: 'live',
+        level: '入门',
+      },
+      {
         slug: 'riemann',
         title: '黎曼猜想',
         hook: '质数计数的误差有多大，取决于 ζ 的零点是不是全在 σ = ½ 那条竖线上。',

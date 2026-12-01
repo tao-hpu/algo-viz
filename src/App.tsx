@@ -36,6 +36,7 @@ const Kakeya = L(() => import('./pages/Kakeya'), 'Kakeya')
 const PValue = L(() => import('./pages/PValue'), 'PValue')
 const Anscombe = L(() => import('./pages/Anscombe'), 'Anscombe')
 const Riemann = L(() => import('./pages/Riemann'), 'Riemann')
+const PrimeSpiral = L(() => import('./pages/PrimeSpiral'), 'PrimeSpiral')
 
 function PageFallback() {
   return <div className="page-loading" role="status" aria-live="polite">加载中…</div>
@@ -69,6 +70,7 @@ export default function App() {
           <Route path="/a/kakeya" element={<Suspense fallback={<PageFallback />}><Kakeya /></Suspense>} />
           <Route path="/a/p-value" element={<Suspense fallback={<PageFallback />}><PValue /></Suspense>} />
           <Route path="/a/anscombe" element={<Suspense fallback={<PageFallback />}><Anscombe /></Suspense>} />
+          <Route path="/a/prime-spiral" element={<Suspense fallback={<PageFallback />}><PrimeSpiral /></Suspense>} />
           <Route path="/a/riemann" element={<Suspense fallback={<PageFallback />}><Riemann /></Suspense>} />
           {/* 兜底：拼错的地址、改过名的旧链接，都会走到这里。
               没有这一条的话 Layout 里一个子路由都匹配不上，整页渲染成空白。 */}
