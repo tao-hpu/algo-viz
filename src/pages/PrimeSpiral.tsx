@@ -226,6 +226,15 @@ function SpiralPanel() {
         />
       </div>
 
+      {/* 截图里最常见的误读：在「所有整数」下看到旋臂，就当成质数的规律。 */}
+      <div className="step-note" style={{ maxWidth: S, margin: '12px auto 0' }}>
+        {show === 'all' ? (
+          <>这些臂<em>所有整数都有</em>，来自 2π ≈ 44/7、710/113 这类近似，不是质数的规律。点「只看质数」，看质数空出了哪些臂。</>
+        ) : (
+          <>臂本身还是 2π 的。质数做的是让一部分臂整条消失（点「模 6 / 44 / 710」看是哪些），再在剩下的臂上分得差不多一样多。</>
+        )}
+      </div>
+
       <div className="controls">
         <div className="control" style={{ flex: '1 1 280px' }}>
           <label htmlFor="ps-r">
